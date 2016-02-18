@@ -2,13 +2,15 @@
 
 I was new to both Git and the technologies we use to generate documentation; based on my experience, this is a detailed description of what is involved.  Feel free to fix errors or add your own comments.  The Quarks documentation project is [here](https://github.com/quarks-edge/quarks.documentation).
 
-## Overview of the quarks-edge repositories
+## Overview of the [quarks-edge](https://github.com/quarks-edge) repositories
 
-I found it useful to take a look at some of the projects in quarks-edge to understand what to contribute where.  At the time I am writing this, there are 3 projects in quarks-edge I want to describe.
+I found it useful to take a look at some of the projects in quarks-edge to understand what to contribute where.  At the time I am writing this, there are 3 projects in quarks-edge that I want to describe.
 
-1. **quarks** - The quarks project is the Quarks code itself.  Go here for updating and contributing code, examples, tests, javadoc, etc.
+1. **quarks** - The [quarks repository](https://github.com/quarks-edge/quarks) contains the Quarks code itself.  Go here for updating and contributing code, examples, tests, javadoc, etc.
 
-2. **quarks-edge.github.io** - 
+2. **quarks-edge.github.io** - The [quarks-edge.github.io repository](https://github.com/quarks-edge/quarks-edge.github.io) contains the files needed to display our [io site](http://quarks-edge.github.io/) (or main web page).
+
+3. **quarks.documentation** - The [quarks.docuemntation repository](https://github.com/quarks-edge/quarks.documentation) contains the files needed to generate the content on the [documentation home page](http://quarks-edge.github.io/quarks.documentation//) and the various documentation pages it links to.  The rest of this wiki page describes how to make contributions to quarks.documentation.
 
 ## Install needed software
 
