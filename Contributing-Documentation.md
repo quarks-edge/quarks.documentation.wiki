@@ -30,11 +30,15 @@ You will need to run Jekyll on your machine in order to preview your doc changes
 
 Start jekyll:
 
+  ```
   $ jekyll serve
+  ```
 
 The jekyll server will start and print informational messages to your screen.  Towards the end of the messages, find the Server Address message:
 
+  ```
    Server address: http://127.0.0.1:4010/quarks.documentation/
+  ```
 
 Copy the url from this message and paste it into your browser.  You will be able to see the documentation home page running from the local quarks.documentation repository on your machine.
 
