@@ -46,7 +46,16 @@ Copy the url from the server address message and paste it into your browser.  Yo
 
 Keep Jekyll running on your local machine as you work on the documentation files.  We use Markdown for formatting text in our documentation files. The [Writing on Github](https://help.github.com/categories/writing-on-github/) page is a good introduction to Markdown.  I found the [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) to be very useful.
 
-You will find most of the documents in [quarks.documentation/docs/quarks](https://github.com/quarks-edge/quarks.documentation/tree/gh-pages/docs/quarks).  For example, if you wanted to edit the Getting Started information, use your editor to that file at quarks.documentation/docs/quarks/quarks-getting-started.md.
+You will find most of the documents in [quarks.documentation/docs/quarks](https://github.com/quarks-edge/quarks.documentation/tree/gh-pages/docs/quarks).  For example, if you wanted to edit the Getting Started information, use your editor to open that file at quarks.documentation/docs/quarks/quarks-getting-started.md.  If you are creating a new markdown file for our documentation, you will need the following header at the very top of the file. For example:
+
+  ```
+---
+layout: docs
+title: Getting Started
+description:  Quarks Getting Started
+weight: 10
+---
+  ```
 
 
   
