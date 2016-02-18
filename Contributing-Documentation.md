@@ -10,7 +10,7 @@ I found it useful to take a look at some of the projects in quarks-edge to under
 
 2. **quarks-edge.github.io** - The [quarks-edge.github.io repository](https://github.com/quarks-edge/quarks-edge.github.io) contains the files needed to display our [io site](http://quarks-edge.github.io/) (or main web page).
 
-3. **quarks.documentation** - The [quarks.docuemntation repository](https://github.com/quarks-edge/quarks.documentation) contains the files needed to generate the content on the [documentation home page](http://quarks-edge.github.io/quarks.documentation//) and the various documentation pages it links to.  The rest of this wiki page describes how to make contributions to quarks.documentation.
+3. **quarks.documentation** - The [quarks.documentation repository](https://github.com/quarks-edge/quarks.documentation) contains the files needed to generate the content on the [documentation home page](http://quarks-edge.github.io/quarks.documentation//) and the various documentation pages it links to.  The rest of this wiki page describes how to make contributions to quarks.documentation.
 
 ## Install needed software
 
@@ -22,7 +22,7 @@ I found it useful to take a look at some of the projects in quarks-edge to under
 You will need to fork the [quarks-edge/quarks-documentation](https://github.com/quarks-edge/quarks.documentation) and create a local clone.  Read about how to create a fork and create a local clone [here](https://help.github.com/articles/fork-a-repo/).  Make sure you [sync](https://help.github.com/articles/syncing-a-fork/) regularly so you have the latest changes.  Please note that you will need to replace "master" with "gh-pages" when implementing the examples referenced in the [Syncing a fork document](https://help.github.com/articles/syncing-a-fork/). 
 
 ## Run Jekyll
-You will need to run Jekyll on your machine in order to preview your doc changes locally.  In order to start Jekyll, you will need a shell.  On my Windows machine, I use Git Bash (which comes as part of your Git installation) to start Jekyll. First cd to the root directory of the quarks.documentation reppository on your machine.  On my machine:
+You will need to run Jekyll on your machine in order to preview your doc changes locally.  In order to start Jekyll, you will need a shell.  On my Windows machine, I use Git Bash (which comes as part of your Git installation) to start Jekyll. First cd to the root directory of the quarks.documentation repository on your machine.  On my machine:
 
   ```
   $ cd /c/quarks.documentation
@@ -40,6 +40,6 @@ The jekyll server will start and print informational messages to your screen.  T
    Server address: http://127.0.0.1:4010/quarks.documentation/
   ```
 
-Copy the url from this message and paste it into your browser.  You will be able to see the documentation home page running from the local quarks.documentation repository on your machine.
+Copy the url from this message and paste it into your browser.  You will see the documentation home page running from the local quarks.documentation repository on your machine.
 
   
