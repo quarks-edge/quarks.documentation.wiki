@@ -57,7 +57,7 @@ weight: 10
 ---
   ```
 
-The **layout** field should refer to one of the html files in [documentation/docs/_layouts](https://github.com/quarks-edge/quarks.documentation/tree/gh-pages/_layouts).  The most commonly used value is "docs".  
+The **layout** field refers to one of the html files in [documentation/docs/_layouts](https://github.com/quarks-edge/quarks.documentation/tree/gh-pages/_layouts).  The most commonly used value is "docs".  
 
 The **weight** field defines the relative location of your document to others on the [documentation home page](http://quarks-edge.github.io/quarks.documentation/index.html).  For example, if quarks-getting-started.md has a weight of 10 and common-quarks-operations.md has a weight of 11, then "Common Quarks Operations" will be listed after "Getting Started" on the documentation home page.
 
