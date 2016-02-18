@@ -24,7 +24,9 @@ You will need to fork the [quarks-edge/quarks-documentation](https://github.com/
 ## Run Jekyll
 You will need to run Jekyll on your machine in order to preview your doc changes locally.  In order to start Jekyll, you will need a shell.  On my Windows machine, I use Git Bash (which comes as part of your Git installation) to start Jekyll. First cd to the root directory of the quarks.documentation reppository on your machine.  On my machine:
 
+  ```
   $ cd /c/quarks.documentation
+  ```
 
 Start jekyll:
 
