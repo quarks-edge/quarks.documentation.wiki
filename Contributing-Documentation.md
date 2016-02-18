@@ -2,6 +2,14 @@
 
 I was new to both Git and the technologies we use to generate documentation; based on my experience, this is a detailed description of what is involved.  Feel free to fix errors or add your own comments.  The Quarks documentation project is [here](https://github.com/quarks-edge/quarks.documentation).
 
+## Overview of the quarks-edge repositories
+
+I found it useful to take a look at some of the projects in quarks-edge to understand what to contribute where.  At the time I am writing this, there are 3 projects in quarks-edge I want to describe.
+
+1. **quarks** - The quarks project is the Quarks code itself.  Go here for updating and contributing code, examples, tests, javadoc, etc.
+
+2. **quarks-edge.github.io** - 
+
 ## Install needed software
 
 * You probably already have [Git](https://git-scm.com/downloads) installed on your machine; you will need it to contribute doc.
