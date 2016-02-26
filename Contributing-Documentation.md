@@ -16,7 +16,7 @@ I found it useful to take a look at some of the projects in quarks-edge to under
 
 * You probably already have [Git](https://git-scm.com/downloads) installed on your machine; you will need it to contribute doc.
 * You can use your favorite editor for creating or editing Markdown documents.  I found [Atom](https://atom.io/) to be a good editor for Markdown.
-* We use [Jekyll](http://jekyllrb.com/docs/installation/) to generate html from Markdown.  Jekyll does not officially support Windows, but it will work.  I have a Windows 7 machine and found [these instructions](http://jekyll-windows.juthilo.com/) very useful.  I followed them carefully and all seems to be working well.
+* Quarks uses [Jekyll](http://jekyllrb.com/docs/installation/) to generate html from Markdown.  Jekyll does not officially support Windows, but it will work.  I have a Windows 7 machine and found [these instructions](http://jekyll-windows.juthilo.com/) very useful.  I followed them carefully and all seems to be working well.
 
 ## Set up your repository
 You will need to fork the [quarks-edge/quarks-documentation](https://github.com/quarks-edge/quarks.documentation) and create a local clone.  Read about how to create a fork and create a local clone [here](https://help.github.com/articles/fork-a-repo/).  Make sure you [sync](https://help.github.com/articles/syncing-a-fork/) regularly so you have the latest changes.  Please note that you will need to replace "master" with "gh-pages" when implementing the examples referenced in the [Syncing a fork document](https://help.github.com/articles/syncing-a-fork/). 
