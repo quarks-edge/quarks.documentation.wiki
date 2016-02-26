@@ -61,4 +61,11 @@ The **layout** field refers to one of the html files in [documentation/docs/_lay
 
 The **weight** field defines the relative location of your document to others on the [documentation home page](http://quarks-edge.github.io/quarks.documentation/index.html).  For example, if quarks-getting-started.md has a weight of 10, and common-quarks-operations.md has a weight of 11, then "Common Quarks Operations" will be listed after "Getting Started" on the documentation home page.
 
+I found Jekyll to be very sensitive to white space, so make sure you have no trailing spaces in your header, particularly after "---".
+
+When you save your Markdown file, Jekyll will automatically generate html and store it in the directory structure under quarks.documentation/_site.  To view the final web page, use the URL you saved above from the Jekyll server output.  Be sure to refresh.
+
+Once you have finished editing and testing your Markdown files, complete your Git checkins for your Markdown files, images, or other files you have added and create your pull request.  You do not need to check in the html files as those will be generated automatically once your pull request is merged. 
+
+When a committer mergers your pull request, be sure to check how it turned out on the web site.  The documentation home is [here](http://quarks-edge.github.io/quarks.documentation//).
   
