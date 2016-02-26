@@ -65,7 +65,11 @@ I found Jekyll to be very sensitive to white space, so make sure you have no tra
 
 When you save your Markdown file, Jekyll will automatically generate html and store it in the directory structure under quarks.documentation/_site.  To view the final web page, use the URL you saved above from the Jekyll server output.  Be sure to refresh.
 
+## Create a pull request
+
 Once you have finished editing and testing your Markdown files, complete your Git checkins for your Markdown files, images, or other files you have added and create your pull request.  You do not need to check in the html files as those will be generated automatically once your pull request is merged. 
 
-When a committer mergers your pull request, be sure to check how it turned out on the web site.  The documentation home is [here](http://quarks-edge.github.io/quarks.documentation//).
+## Verify the changes are on the web site and work properly
+
+When a committer mergers your pull request, be sure to test it on the web site.  The documentation home is [here](http://quarks-edge.github.io/quarks.documentation//).
   
