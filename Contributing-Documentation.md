@@ -69,7 +69,4 @@ When you save your Markdown file, Jekyll will automatically generate html and st
 
 Once you have finished editing and testing your Markdown files, complete your Git checkins for your Markdown files, images, or other files you have added and create your pull request.  You do not need to check in the html files as those will be generated automatically once your pull request is merged. 
 
-## Verify the changes are on the web site and work properly
-
-When a committer mergers your pull request, be sure to test it on the web site.  The documentation home is [here](http://quarks-edge.github.io/quarks.documentation//).
   
